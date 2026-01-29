@@ -242,8 +242,8 @@ void InputBroker::Init()
         concurrency::mainDelay.interruptFromISR(&higherWake);
     };
     cancelConfig.singlePress = INPUT_BROKER_CANCEL;
-    cancelConfig.longPress = INPUT_BROKER_SHUTDOWN;
-    cancelConfig.longPressTime = 4000;
+    cancelConfig.longPress = INPUT_BROKER_SELECT;
+    cancelConfig.longPressTime = 500;
     CancelButtonThread->initButton(cancelConfig);
 #endif
 
